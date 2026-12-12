@@ -7,6 +7,10 @@ Easy audit trails.
 Installation
 ---
 
+Requires Python 3.10 or newer (tested on 3.10-3.13) and Django 3.2 to 5.1 on a supported Python for that Django release.
+
+**Breaking change:** Python 3.8 and 3.9 are end of life and no longer supported; the next release requires Python >= 3.10.
+
 ```shell
 pip install django-audimatic
 
