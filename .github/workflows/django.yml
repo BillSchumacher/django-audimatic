@@ -40,6 +40,13 @@ jobs:
             python-version: "3.13"
           - dj-version: "5.0.*"
             python-version: "3.13"
+          # psycopg 3 is supported from Django 4.2; older Django needs psycopg2
+          - dj-version: "3.2.*"
+            psycopg: "psycopg[binary,pool]"
+          - dj-version: "4.0.*"
+            psycopg: "psycopg[binary,pool]"
+          - dj-version: "4.1.*"
+            psycopg: "psycopg[binary,pool]"
     services:
       postgres:
         image: postgres:latest
